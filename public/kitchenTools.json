@@ -1,0 +1,10 @@
+[
+{"id":1, "title":"Chef Knife 8\"", "price":39.99, "image":"https://i.imgur.com/4YQZb1M.png", "category":"Knives", "description":"High-carbon stainless steel chef knife."},
+{"id":2, "title":"Nonstick Frying Pan 10\"", "price":29.99, "image":"https://i.imgur.com/3Qf5c0G.png", "category":"Cookware", "description":"Durable nonstick surface for easy cooking."},
+{"id":3, "title":"Silicone Spatula Set", "price":12.5, "image":"https://i.imgur.com/2nCt3Sbl.png", "category":"Utensils", "description":"Heat resistant silicone spatulas - 3 pcs."},
+{"id":4, "title":"Stainless Steel Measuring Cups", "price":15.0, "image":"https://i.imgur.com/pT0V1qL.png", "category":"Measuring", "description":"Set of 5 measuring cups with ring."},
+{"id":5, "title":"Garlic Press", "price":9.75, "image":"https://i.imgur.com/7M0Z6cF.png", "category":"Tools", "description":"Easy-press garlic crusher."},
+{"id":6, "title":"Cutting Board - Bamboo", "price":22.0, "image":"https://i.imgur.com/9QG2b6K.png", "category":"Boards", "description":"Eco-friendly bamboo cutting board."},
+{"id":7, "title":"Immersion Blender", "price":49.99, "image":"https://i.imgur.com/1XJQ2fP.png", "category":"Appliances", "description":"Handheld blender for soups & smoothies."},
+{"id":8, "title":"Oven Mitts (Pair)", "price":8.99, "image":"https://i.imgur.com/n6X5bK7.png", "category":"Textiles", "description":"Heatproof oven gloves - set of 2."}
+]
